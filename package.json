@@ -4,6 +4,7 @@
   "description": "Dig Application =========================",
   "main": "gulpfile.js",
   "dependencies": {
+    "brace-expansion": "1.1.18",
     "del": "^5.0.0",
     "glob": "^7.1.4",
     "gulp": "^4.0.2",
@@ -31,5 +32,7 @@
     "url": "https://github.com/feeblefruits/dig/issues"
   },
   "homepage": "https://github.com/feeblefruits/dig",
-  "devDependencies": {}
+  "overrides": {
+    "brace-expansion": "1.1.18"
+  }
 }
