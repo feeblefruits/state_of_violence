@@ -2,7 +2,7 @@
 
 const glob          =   require('glob'),
   gulp              =   require('gulp'),
-  gulpSass          =   require('gulp-sass'),
+  gulpSass          =   require('gulp-sass')(require('sass')),
   gulpSassLint      =   require('gulp-sass-lint'),
   gulpSassGlob      =   require('gulp-sass-glob'),
   gulpCleanCSS      =   require('gulp-clean-css'),
