@@ -4,21 +4,11 @@
   "description": "Dig Application =========================",
   "main": "gulpfile.js",
   "dependencies": {
-    "brace-expansion": "1.1.18",
-    "del": "^5.0.0",
-    "glob": "^7.1.4",
     "gulp": "^5.0.1",
-    "gulp-bless": "^4.0.1",
-    "gulp-clean-css": "^4.2.0",
-    "gulp-minify": "^3.1.0",
-    "gulp-notify": "^3.2.0",
-    "gulp-rename": "^1.4.0",
+    "gulp-clean-css": "^4.3.0",
     "gulp-sass": "^6.0.1",
     "gulp-sass-glob": "^1.1.0",
-    "gulp-sass-lint": "^1.4.0",
-    "gulp-sourcemaps": "^2.6.5",
-    "sass": "^1.109.0",
-    "uglify": "^0.1.5"
+    "sass": "^1.109.0"
   },
   "scripts": {
     "test": "gulp"
@@ -32,8 +22,5 @@
   "bugs": {
     "url": "https://github.com/feeblefruits/dig/issues"
   },
-  "homepage": "https://github.com/feeblefruits/dig",
-  "overrides": {
-    "brace-expansion": "1.1.18"
-  }
+  "homepage": "https://github.com/feeblefruits/dig"
 }
