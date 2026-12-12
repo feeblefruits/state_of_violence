@@ -7,7 +7,6 @@
     "gulp": "^5.0.1",
     "gulp-clean-css": "^4.3.0",
     "gulp-sass": "^6.0.1",
-    "gulp-sass-glob": "^1.1.0",
     "sass": "^1.109.0"
   },
   "scripts": {
@@ -22,5 +21,8 @@
   "bugs": {
     "url": "https://github.com/feeblefruits/dig/issues"
   },
-  "homepage": "https://github.com/feeblefruits/dig"
+  "homepage": "https://github.com/feeblefruits/dig",
+  "devDependencies": {
+    "glob": "^14.0.9"
+  }
 }
